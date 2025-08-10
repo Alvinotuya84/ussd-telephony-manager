@@ -9,6 +9,11 @@
     "start": "react-native start",
     "test": "jest"
   },
+  "codegenConfig": {
+    "name": "USSDTurboSpec",
+    "type": "modules",
+    "jsSrcsDir": "src"
+  },
   "dependencies": {
     "@react-native/new-app-screen": "0.80.2",
     "react": "19.1.0",
